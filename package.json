@@ -1,0 +1,23 @@
+{
+  "name": "mymem",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harness-Agnostic Team Memory & Skills Hub (MCP-Only)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run build --workspace=@mymem/shared && (npm run dev --workspace=@mymem/server & npm run dev --workspace=@mymem/web & wait)",
+    "dev:server": "npm run dev --workspace=@mymem/server",
+    "dev:web": "npm run dev --workspace=@mymem/web",
+    "build": "npm run build --workspace=@mymem/shared && npm run build --workspace=@mymem/server && npm run build --workspace=@mymem/web",
+    "typecheck": "npm run build --workspace=@mymem/shared && npm run typecheck --workspace=@mymem/server && npm run typecheck --workspace=@mymem/web",
+    "test": "npm run build --workspace=@mymem/shared && npm run test --workspace=@mymem/server",
+    "seed": "npm run seed --workspace=@mymem/server"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "Apache-2.0"
+}

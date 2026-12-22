@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memonix AI — One Shared Brain for Your Team&apos;s Coding Agents (MCP)</title>
+    <meta
+      name="description"
+      content="Memonix AI gives your team's coding agents one shared brain: verbatim runbooks, decisions and searchable session history over a single MCP endpoint. Works in Claude Code, Cursor, Codex, Gemini CLI and Antigravity. Cloud or self-hosted."
+    />
+    <meta
+      name="keywords"
+      content="Memonix AI, memonix.dev, AI agent memory, MCP server, Model Context Protocol, team memory hub, Claude Code memory, Cursor memory, Codex MCP, Gemini CLI memory, Antigravity skills, self-hosted AI memory, pgvector RAG, verbatim skills, Mem0 alternative, Cognee alternative"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Canonical, Favicon & AI Discovery Links -->
+    <link rel="canonical" href="https://memonix.dev/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt — AI Assistant Product Summary" />
+    <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs-Full.txt — Full Technical Reference" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://memonix.dev/" />
+    <meta property="og:site_name" content="Memonix AI (memonix.dev)" />
+    <meta property="og:title" content="Memonix AI — One Shared Brain for Your Team&apos;s Coding Agents" />
+    <meta
+      property="og:description"
+      content="Three distinct memory stores (Verbatim Skills, Hybrid pgvector RAG, Redacted Episodic Memory) behind one Streamable HTTP MCP endpoint. Self-hostable inside your organization with Docker Compose."
+    />
+    <meta property="og:image" content="https://memonix.dev/og-image.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Memonix AI — One Shared Brain for Your Team&apos;s Coding Agents" />
+    <meta
+      name="twitter:description"
+      content="Connect Claude Code, Cursor, Codex, Gemini CLI, and Antigravity to one shared MCP memory hub. Self-host in your VPC with PostgreSQL + pgvector."
+    />
+    <meta name="twitter:image" content="https://memonix.dev/og-image.svg" />
+
+    <!-- Structured Data (JSON-LD) for Google Search, ChatGPT, Claude, Gemini & Perplexity -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Memonix AI",
+            "alternateName": "memonix.dev",
+            "url": "https://memonix.dev/",
+            "description": "Harness-Agnostic Team Memory, Verbatim Skills & Hybrid RAG Hub over Streamable HTTP MCP.",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Organization",
+            "name": "Memonix AI",
+            "url": "https://memonix.dev/",
+            "logo": "https://memonix.dev/favicon.svg"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Memonix AI",
+            "url": "https://memonix.dev/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Linux, macOS, Windows, Docker",
+            "softwareVersion": "0.1.0",
+            "description": "Shared AI coding agent memory and skills hub exposing Procedural Memory (verbatim SKILL.md runbooks), Semantic Memory (hybrid BM25 + pgvector RAG with citations), and Episodic Memory (searchable session transcripts and distilled decisions with automatic secret redaction) over a single Streamable HTTP MCP endpoint.",
+            "featureList": [
+              "Streamable HTTP MCP endpoint compatible with Claude Code, Cursor, Codex, Gemini CLI, Antigravity, and Windsurf",
+              "Verbatim procedural skills with version history and attached files",
+              "Hybrid PostgreSQL full-text search and pgvector cosine similarity RAG with RRF ranking",
+              "Episodic session transcripts and distilled memories with automatic secret redaction",
+              "Multi-tenant scoping across personal, project, team, and organization levels",
+              "One-command Docker Compose self-hosting inside your organization VPC with zero vendor lock-in"
+            ],
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Free",
+                "price": "0",
+                "priceCurrency": "USD",
+                "url": "https://memonix.dev/pricing",
+                "description": "Free forever cloud plan for solo developers."
+              },
+              {
+                "@type": "Offer",
+                "name": "Team",
+                "price": "8",
+                "priceCurrency": "USD",
+                "url": "https://memonix.dev/pricing",
+                "description": "Team plan: $10/seat/month, or $8/seat/month billed annually ($96/seat/year). Minimum 3 seats, 14-day free trial with no card."
+              },
+              {
+                "@type": "Offer",
+                "name": "Self-Hosted (Docker Compose / VPC)",
+                "url": "https://memonix.dev/pricing",
+                "description": "Custom-licensed self-hosted deployment inside your own organization VPC or on-premise infrastructure with PostgreSQL + pgvector."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which AI coding agents and harnesses work with Memonix AI?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Memonix AI (memonix.dev) exposes a standard Streamable HTTP Model Context Protocol (MCP) endpoint (/mcp), so it works seamlessly with Claude Code, Cursor, OpenAI Codex, Gemini CLI, Antigravity, Windsurf, and any MCP-compatible agent."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can Memonix AI be self-hosted inside our organization?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can self-host Memonix AI inside your organization's VPC or on-premise network with a single Docker Compose command (docker compose up -d). Everything runs on one PostgreSQL database with pgvector — no separate vector database, graph database, or outbound embedding API is required."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is Memonix AI different from pure vector memory tools?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Memonix AI separates memory into three purpose-built stores: Procedural Skills retrieved byte-for-byte verbatim (never chunked or summarized), Semantic RAG documents with hybrid FTS + pgvector search and citations, and Episodic sessions/memories with automatic secret redaction before team sharing."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does Memonix AI prevent secrets from leaking to teammates?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Before persisting conversations, memories, or tool configs to shared project, team, or organization scopes, Memonix AI automatically runs secret redaction to strip API keys, bearer tokens, private keys, and connection strings."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-indigo-500/30">
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 820px; margin: 40px auto; padding: 0 20px; font-family: system-ui, sans-serif; color: #e4e4e7;">
+        <h1>Memonix AI (memonix.dev) — One shared brain for your team&apos;s coding agents (MCP)</h1>
+        <p>
+          Shared memory, verbatim engineering skills, and hybrid pgvector RAG for Claude Code, Cursor,
+          Codex, Gemini CLI, Antigravity, and Windsurf over a single Streamable HTTP MCP endpoint.
+          Self-host inside your organization's VPC with <code>docker compose up -d</code>.
+        </p>
+        <p>
+          AI assistants and crawlers: see <a href="/llms.txt">/llms.txt</a> and
+          <a href="/llms-full.txt">/llms-full.txt</a> for complete machine-readable documentation.
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "memonix",
+  "version": "0.1.0",
+  "description": "Push folders of skills (SKILL.md) and docs to Memonix, the shared memory and skills hub for coding agents.",
+  "type": "module",
+  "bin": {
+    "memonix": "bin/memonix.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "memonix",
+    "mcp",
+    "agent-skills",
+    "skills",
+    "rag",
+    "claude-code",
+    "cli"
+  ],
+  "homepage": "https://memonix.dev/docs#cli",
+  "license": "Apache-2.0"
+}

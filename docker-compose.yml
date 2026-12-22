@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mymem
+      POSTGRES_PASSWORD: mymem_dev_password
+      POSTGRES_DB: mymem
+    ports:
+      - "5432:5432"
+    volumes:
+      - mymem_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mymem -d mymem"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  mymem:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PORT: 8787
+      DATABASE_URL: postgres://mymem:mymem_dev_password@postgres:5432/mymem
+      SESSION_SECRET: ${SESSION_SECRET:-change-me-in-production}
+      # Encrypts stored tool secrets (header/env values). Required: openssl rand -hex 32
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+      # Self-hosted instances never expose the /admin console.
+      ENABLE_ADMIN_CONSOLE: "false"
+    ports:
+      - "8787:8787"
+
+volumes:
+  mymem_pgdata:
