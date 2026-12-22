@@ -3,7 +3,7 @@ import type {
   WorkspaceGovernanceDocItem,
   WorkspaceGovernanceMemoryItem,
   WorkspaceSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   BookMarked,
   Brain,

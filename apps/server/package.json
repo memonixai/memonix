@@ -1,5 +1,5 @@
 {
-  "name": "@mymem/server",
+  "name": "@memonix/server",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
@@ -15,7 +15,7 @@
     "@electric-sql/pglite": "^0.2.17",
     "@hono/node-server": "^1.14.1",
     "@modelcontextprotocol/sdk": "^1.12.1",
-    "@mymem/shared": "*",
+    "@memonix/shared": "*",
     "@sentry/node": "^11.28.0",
     "hono": "^4.7.6",
     "pg": "^8.14.1",

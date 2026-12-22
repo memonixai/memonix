@@ -1,5 +1,5 @@
 import { createHash, createHmac, randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
-import type { UserPrincipal, WorkspaceRole } from "@mymem/shared";
+import type { UserPrincipal, WorkspaceRole } from "@memonix/shared";
 import { config, isAdminConsoleEnabled, ROOT_ADMIN_EMAIL } from "../config.js";
 import type { DbClient } from "../db/client.js";
 

@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import type { ConversationRecord } from "@mymem/shared";
+import type { ConversationRecord } from "@memonix/shared";
 import { createApp } from "./app.js";
 import { createDbClient, type DbClient } from "./db/client.js";
 import { runMigrations } from "./db/schema.js";

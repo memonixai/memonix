@@ -8,7 +8,7 @@
  * indexed instead of embedding it twice.
  */
 import { createHash } from "node:crypto";
-import type { DocTier, DocumentRecord, MemoryScope, ProjectSummary, UserPrincipal } from "@mymem/shared";
+import type { DocTier, DocumentRecord, MemoryScope, ProjectSummary, UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { chunkDocument } from "../lib/chunker.js";
 import { extractUploadedFile, FileExtractError, splitIntoParts } from "../lib/fileExtract.js";

@@ -10,7 +10,7 @@ import type {
   WorkspaceStats,
   WorkspaceStatsWindow,
   WorkspaceSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { newId } from "../lib/auth.js";
 import {

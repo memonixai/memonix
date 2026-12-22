@@ -1,4 +1,4 @@
-import type { ProjectSummary, UserPrincipal } from "@mymem/shared";
+import type { ProjectSummary, UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { newId } from "../lib/auth.js";
 import { canAutoCreateProject } from "../edition.js";

@@ -7,7 +7,7 @@ import type {
   ProjectSummary,
   SearchScope,
   UserPrincipal,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { newId } from "../lib/auth.js";
 import { INPUT_LIMITS, InputLimitError } from "../lib/inputLimits.js";

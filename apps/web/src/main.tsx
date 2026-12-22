@@ -1,6 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { applyPlanOverrides, PlanIdValues, type PlanOverride, type PlanOverrides } from "@mymem/shared";
+import { applyPlanOverrides, PlanIdValues, type PlanOverride, type PlanOverrides } from "@memonix/shared";
 import { App } from "./App";
 import { initBrowserMonitoring } from "./lib/monitoring";
 import "./index.css";

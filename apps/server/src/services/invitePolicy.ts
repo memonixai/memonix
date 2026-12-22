@@ -1,4 +1,4 @@
-import type { InviteWhoCanInvite, UserPrincipal, WorkspaceInvitePolicy } from "@mymem/shared";
+import type { InviteWhoCanInvite, UserPrincipal, WorkspaceInvitePolicy } from "@memonix/shared";
 import { z } from "zod";
 import type { DbClient } from "../db/client.js";
 import { normalizeEmail } from "../lib/auth.js";

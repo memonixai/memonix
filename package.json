@@ -1,5 +1,5 @@
 {
-  "name": "mymem",
+  "name": "memonix-monorepo",
   "version": "0.1.0",
   "private": true,
   "description": "Harness-Agnostic Team Memory & Skills Hub (MCP-Only)",
@@ -8,13 +8,13 @@
     "apps/*"
   ],
   "scripts": {
-    "dev": "npm run build --workspace=@mymem/shared && (npm run dev --workspace=@mymem/server & npm run dev --workspace=@mymem/web & wait)",
-    "dev:server": "npm run dev --workspace=@mymem/server",
-    "dev:web": "npm run dev --workspace=@mymem/web",
-    "build": "npm run build --workspace=@mymem/shared && npm run build --workspace=@mymem/server && npm run build --workspace=@mymem/web",
-    "typecheck": "npm run build --workspace=@mymem/shared && npm run typecheck --workspace=@mymem/server && npm run typecheck --workspace=@mymem/web",
-    "test": "npm run build --workspace=@mymem/shared && npm run test --workspace=@mymem/server",
-    "seed": "npm run seed --workspace=@mymem/server"
+    "dev": "npm run build --workspace=@memonix/shared && (npm run dev --workspace=@memonix/server & npm run dev --workspace=@memonix/web & wait)",
+    "dev:server": "npm run dev --workspace=@memonix/server",
+    "dev:web": "npm run dev --workspace=@memonix/web",
+    "build": "npm run build --workspace=@memonix/shared && npm run build --workspace=@memonix/server && npm run build --workspace=@memonix/web",
+    "typecheck": "npm run build --workspace=@memonix/shared && npm run typecheck --workspace=@memonix/server && npm run typecheck --workspace=@memonix/web",
+    "test": "npm run build --workspace=@memonix/shared && npm run test --workspace=@memonix/server",
+    "seed": "npm run seed --workspace=@memonix/server"
   },
   "engines": {
     "node": ">=20.0.0"

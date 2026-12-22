@@ -1,4 +1,4 @@
-import type { AuditLogListResponse } from "@mymem/shared";
+import type { AuditLogListResponse } from "@memonix/shared";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { createApp } from "./app.js";
 import { createDbClient, type DbClient } from "./db/client.js";

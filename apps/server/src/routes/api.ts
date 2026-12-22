@@ -34,7 +34,7 @@ import {
   WorkspaceDefaultRoleSchema,
   WorkspaceRoleSchema,
   WorkspaceStatsWindowSchema,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import { Hono } from "hono";
 import {
   assertCanAddGroupMember,

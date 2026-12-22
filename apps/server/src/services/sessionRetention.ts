@@ -7,7 +7,7 @@ import {
   type SubscriptionStatus,
   type SubscriptionSubjectType,
   type UserPrincipal,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import { config } from "../config.js";
 import type { DbClient } from "../db/client.js";
 import { type AuditContext, recordAuditEvent } from "./auditLog.js";

@@ -1,6 +1,6 @@
 // Plan-limit error shared by core and the hosted cloud (MNX-083). Core code catches it; only the
 // cloud plan-limit checks throw it (see edition.ts).
-import type { PlanId, PlanLimitErrorPayload, PlanLimitResource } from "@mymem/shared";
+import type { PlanId, PlanLimitErrorPayload, PlanLimitResource } from "@memonix/shared";
 import { config } from "../config.js";
 
 export interface PlanLimitErrorDetails {

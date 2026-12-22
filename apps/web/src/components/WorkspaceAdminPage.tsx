@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { WorkspaceSummary } from "@mymem/shared";
+import type { WorkspaceSummary } from "@memonix/shared";
 import {
   ArrowLeft,
   BarChart3,

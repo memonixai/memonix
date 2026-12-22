@@ -1,4 +1,4 @@
-import type { UserPrincipal } from "@mymem/shared";
+import type { UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { newId } from "../lib/auth.js";
 import { buildScopeFilter, requireNotViewer, resolveWorkspaceId } from "./scope.js";

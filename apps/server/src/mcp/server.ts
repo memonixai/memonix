@@ -20,7 +20,7 @@ import {
   ToolScriptRuntimeSchema,
   ToolTransportSchema,
   type UserPrincipal,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import { z } from "zod";
 import type { DbClient } from "../db/client.js";
 import { INPUT_LIMITS, InputLimitError } from "../lib/inputLimits.js";

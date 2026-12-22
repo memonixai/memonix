@@ -5,7 +5,7 @@ import type {
   ToolRecord,
   ToolScriptRuntime,
   ToolTransport,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   Check,
   Code2,

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import type { WorkspaceGovernanceToolRecord, WorkspaceSummary } from "@mymem/shared";
+import type { WorkspaceGovernanceToolRecord, WorkspaceSummary } from "@memonix/shared";
 import {
   CheckCircle2,
   Clock,

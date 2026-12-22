@@ -6,7 +6,7 @@ import type {
   UserPrincipal,
   WorkspaceInviteRecord,
   WorkspaceRole,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import { config } from "../config.js";
 import type { DbClient } from "../db/client.js";
 import { newId, normalizeEmail } from "../lib/auth.js";

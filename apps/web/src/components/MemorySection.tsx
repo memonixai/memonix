@@ -6,7 +6,7 @@ import type {
   ProjectSummary,
   TeamSummary,
   WorkspaceInviteRecord,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   BookMarked,
   Database,

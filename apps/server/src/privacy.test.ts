@@ -6,7 +6,7 @@
  *  4. request_logs never keep search text.
  */
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import type { UserPrincipal } from "@mymem/shared";
+import type { UserPrincipal } from "@memonix/shared";
 import { createApp } from "./app.js";
 import { createDbClient, type DbClient } from "./db/client.js";
 import { runMigrations } from "./db/schema.js";

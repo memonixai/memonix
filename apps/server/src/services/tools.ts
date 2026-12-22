@@ -6,7 +6,7 @@ import type {
   ToolScriptRuntime,
   ToolTransport,
   UserPrincipal,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { newId } from "../lib/auth.js";
 import { type AuditContext, recordAuditEvent } from "./auditLog.js";

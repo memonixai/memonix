@@ -16,7 +16,7 @@ import {
   User,
   X,
 } from "lucide-react";
-import type { OnboardingFirstCall, OnboardingStatus, WorkspaceSummary } from "@mymem/shared";
+import type { OnboardingFirstCall, OnboardingStatus, WorkspaceSummary } from "@memonix/shared";
 import { api, type WorkspaceMe } from "../lib/api";
 import { BrandLogo } from "./BrandLogo";
 import { isPersonalWorkspace } from "./WorkspacePicker";

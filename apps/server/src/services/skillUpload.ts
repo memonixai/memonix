@@ -12,7 +12,7 @@
  * becomes a skill file at its path relative to SKILL.md. Binary files are skipped and
  * reported.
  */
-import type { MemoryScope, ProjectSummary, SkillRecord, UserPrincipal } from "@mymem/shared";
+import type { MemoryScope, ProjectSummary, SkillRecord, UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { FileExtractError, isZip } from "../lib/fileExtract.js";
 import { INPUT_LIMITS } from "../lib/inputLimits.js";

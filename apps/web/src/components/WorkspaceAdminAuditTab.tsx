@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { AuditLogRecord, WorkspaceSummary } from "@mymem/shared";
+import type { AuditLogRecord, WorkspaceSummary } from "@memonix/shared";
 import { ChevronDown, ChevronRight, RefreshCw, ScrollText, Search } from "lucide-react";
 import { api } from "../lib/api";
 

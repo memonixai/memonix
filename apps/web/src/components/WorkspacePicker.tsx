@@ -1,4 +1,4 @@
-import type { WorkspaceSummary } from "@mymem/shared";
+import type { WorkspaceSummary } from "@memonix/shared";
 import { useEffect, useRef, useState } from "react";
 import { Building2, Check, ChevronDown, ChevronRight, Plus, User } from "lucide-react";
 import type { WorkspaceMe } from "../lib/api";

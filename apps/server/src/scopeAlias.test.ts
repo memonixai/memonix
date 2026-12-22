@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MemoryScopeInputSchema, SearchScopeInputSchema } from "@mymem/shared";
+import { MemoryScopeInputSchema, SearchScopeInputSchema } from "@memonix/shared";
 
 describe("scope=group alias (MNX-086)", () => {
   it("stores group as team and keeps team working", () => {

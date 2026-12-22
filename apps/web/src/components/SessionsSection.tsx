@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { ConversationRecord, HarnessType, MemoryScope, ProjectSummary } from "@mymem/shared";
+import type { ConversationRecord, HarnessType, MemoryScope, ProjectSummary } from "@memonix/shared";
 import {
   FolderGit2,
   Lock,

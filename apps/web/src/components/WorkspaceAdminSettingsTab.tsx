@@ -4,7 +4,7 @@ import type {
   WorkspaceInvitePolicy,
   WorkspaceRetentionSettings,
   WorkspaceSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   AlertTriangle,
   AtSign,

@@ -11,7 +11,7 @@ import type {
   WorkspaceGovernanceToolRecord,
   WorkspaceRole,
   WorkspaceTokenRecord,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { type AuditContext, recordAuditEvent } from "./auditLog.js";
 import { requireAdministeredWorkspace } from "./workspaces.js";

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { ApiTokenRecord, WorkspaceSummary } from "@mymem/shared";
+import type { ApiTokenRecord, WorkspaceSummary } from "@memonix/shared";
 import { Building2, Check, Copy, Download, History, KeyRound, Lock, Plug, ShieldAlert, Sparkles, Trash2 } from "lucide-react";
 import {
   api,

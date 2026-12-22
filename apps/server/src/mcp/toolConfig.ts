@@ -1,4 +1,4 @@
-import type { ToolRecord } from "@mymem/shared";
+import type { ToolRecord } from "@memonix/shared";
 import { redactSecrets } from "../lib/redactor.js";
 
 /**

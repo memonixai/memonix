@@ -1,4 +1,4 @@
-import type { SearchScope, UserPrincipal } from "@mymem/shared";
+import type { SearchScope, UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { buildScopeFilter, resolveProjectId, resolveTeamId, resolveWorkspaceId } from "./scope.js";
 

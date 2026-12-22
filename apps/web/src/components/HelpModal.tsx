@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { SupportTicketCategory, SupportTicketRecord } from "@mymem/shared";
+import type { SupportTicketCategory, SupportTicketRecord } from "@memonix/shared";
 import { CheckCircle2, LifeBuoy, Loader2, Mail, Send, X } from "lucide-react";
 import { api } from "../lib/api";
 

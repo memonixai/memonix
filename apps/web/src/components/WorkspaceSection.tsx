@@ -7,7 +7,7 @@ import type {
   WorkspaceStats,
   WorkspaceStatsWindow,
   WorkspaceSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   Activity,
   BookMarked,

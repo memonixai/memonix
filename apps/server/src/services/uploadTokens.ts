@@ -9,7 +9,7 @@
  * - carries defaults (project, scope, tier, title, …) that form fields may override.
  */
 import { createHash, randomBytes, randomUUID } from "node:crypto";
-import type { UserPrincipal } from "@mymem/shared";
+import type { UserPrincipal } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { loadPrincipalByUserId, lockPrincipalToWorkspace } from "../lib/auth.js";
 import { requireNotViewer } from "./scope.js";

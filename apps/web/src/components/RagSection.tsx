@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { DocSearchHit, DocTier, DocumentRecord, MemoryScope, ProjectSummary } from "@mymem/shared";
+import type { DocSearchHit, DocTier, DocumentRecord, MemoryScope, ProjectSummary } from "@memonix/shared";
 import { Database, FileText, Plus, Search, Trash2, Upload } from "lucide-react";
 import { api } from "../lib/api";
 

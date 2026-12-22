@@ -88,7 +88,7 @@ import type {
   WorkspaceStats,
   WorkspaceStatsWindow,
   WorkspaceSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 export {
   GB,
   MB,
@@ -103,10 +103,10 @@ export {
   type PlanDefinition,
   type PlanId,
   type ResolvedPlanLimits,
-} from "@mymem/shared";
+} from "@memonix/shared";
 
-import type { PlanDefinition as PlanDef, PlanOverride } from "@mymem/shared";
-export type { PlanOverride } from "@mymem/shared";
+import type { PlanDefinition as PlanDef, PlanOverride } from "@memonix/shared";
+export type { PlanOverride } from "@memonix/shared";
 type PlanDefinition = PlanDef;
 
 export interface CrmPlanView {

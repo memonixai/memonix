@@ -1,5 +1,5 @@
 import type { Context, MiddlewareHandler } from "hono";
-import type { UserPrincipal } from "@mymem/shared";
+import type { UserPrincipal } from "@memonix/shared";
 import { isTrustProxyEnabled } from "../config.js";
 
 export interface RateLimitSpec {

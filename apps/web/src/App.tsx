@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Building2, Cpu, FolderGit2, Globe, LifeBuoy, LogOut, Settings, ShieldCheck, Sparkles, User, Users } from "lucide-react";
-import { PLANS } from "@mymem/shared";
+import { PLANS } from "@memonix/shared";
 import { AuthView } from "./components/AuthView";
 import { BrandLogo } from "./components/BrandLogo";
 import { HelpModal } from "./components/HelpModal";

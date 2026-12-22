@@ -683,12 +683,23 @@ ${agentsMd}`;
 
             <Section id="self-host" title="Self-hosting">
               <p>
-                Self-hosting is in <strong className="text-zinc-100">early access</strong>. Memonix AI runs as a single
-                container next to Postgres with pgvector, anywhere Docker runs: AWS, GCP, Azure, Kubernetes or on-prem.
+                The Memonix AI core is open source under Apache-2.0 at{" "}
+                <a
+                  href="https://github.com/memonixai/memonix"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-indigo-400 hover:underline"
+                >
+                  github.com/memonixai/memonix
+                </a>
+                . It runs as a single container next to Postgres with pgvector, anywhere Docker runs: AWS, GCP, Azure,
+                Kubernetes or on-prem.
               </p>
               <ol className="list-decimal space-y-2 pl-5">
                 <li>
-                  Request access from the{" "}
+                  Clone the repository (<C>git clone https://github.com/memonixai/memonix</C>). The Community edition
+                  needs no key. For more than one workspace or 10 users with the full admin layer, request a license
+                  from the{" "}
                   <a href="/pricing" onClick={(e) => handleNav(e, "/pricing")} className="text-indigo-400 hover:underline">
                     pricing page
                   </a>{" "}
@@ -696,11 +707,11 @@ ${agentsMd}`;
                   <a href="mailto:sales@memonix.dev" className="text-indigo-400 hover:underline">
                     sales@memonix.dev
                   </a>
-                  . We send a license key, access to the image and a compose file.
+                  .
                 </li>
                 <li>
-                  Set the environment in <C>.env</C>: <C>MEMONIX_LICENSE</C>, <C>APP_ORIGIN</C> (your public URL),{" "}
-                  <C>SESSION_SECRET</C> (a long random string), <C>DATABASE_URL</C>, and optionally{" "}
+                  Set the environment in <C>.env</C>: <C>APP_ORIGIN</C> (your public URL),{" "}
+                  <C>SESSION_SECRET</C> and <C>ENCRYPTION_KEY</C> (long random strings), <C>DATABASE_URL</C>, <C>MEMONIX_LICENSE</C> if you have one, and optionally{" "}
                   <C>EMBEDDING_PROVIDER=openai</C> with <C>OPENAI_API_KEY</C> for document search (the default{" "}
                   <C>local</C> provider needs no external API).
                 </li>

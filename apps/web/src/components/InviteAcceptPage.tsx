@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { InvitePreview } from "@mymem/shared";
+import type { InvitePreview } from "@memonix/shared";
 import { AlertCircle, Building2, CheckCircle2, LogOut, Users } from "lucide-react";
 import { api, setStoredToken, type WorkspaceMe } from "../lib/api";
 import { AuthView } from "./AuthView";

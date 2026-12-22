@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import type { WorkspaceSummary, WorkspaceTokenRecord } from "@mymem/shared";
+import type { WorkspaceSummary, WorkspaceTokenRecord } from "@memonix/shared";
 import { KeyRound, RefreshCw, Search, ShieldAlert, Trash2 } from "lucide-react";
 import { api } from "../lib/api";
 import { RoleBadge } from "./WorkspaceSection";

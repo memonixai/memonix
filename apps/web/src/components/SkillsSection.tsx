@@ -6,7 +6,7 @@ import type {
   SkillRecord,
   SkillVersionRecord,
   TeamSummary,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import {
   ArrowRightLeft,
   BookMarked,

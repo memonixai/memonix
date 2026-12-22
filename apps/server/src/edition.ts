@@ -13,7 +13,7 @@ import {
   type SubscriptionSubjectType,
   type UsageCategory,
   type UserPrincipal,
-} from "@mymem/shared";
+} from "@memonix/shared";
 import type { Hono } from "hono";
 import type { DbClient } from "./db/client.js";
 import { INPUT_LIMITS } from "./lib/inputLimits.js";

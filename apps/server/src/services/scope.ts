@@ -1,4 +1,4 @@
-import type { SearchScope, UserPrincipal, WorkspaceRole } from "@mymem/shared";
+import type { SearchScope, UserPrincipal, WorkspaceRole } from "@memonix/shared";
 import type { DbClient } from "../db/client.js";
 import { extractGitHubRepos } from "./github.js";
 
